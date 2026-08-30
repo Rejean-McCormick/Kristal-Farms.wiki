@@ -1,0 +1,15 @@
+{
+  "release": "Kristal Farms Final Wiki — Pass 14 Research Baseline",
+  "generated_at": "2026-08-30",
+  "content_parent_commit": "4309f04a6e32a2d050088edfb561cd9917f22bad",
+  "content_tree": "e32e919858e08b422ac8d7fc2f92200d0d341259",
+  "screening_mode": "unranked",
+  "ranking_allowed": false,
+  "markdown_pages": 63,
+  "internal_links_checked": 74,
+  "missing_internal_links": 0,
+  "semantic_warnings": 0,
+  "qa_pass": true,
+  "canonical_basis": "Kristal_Farms_FINAL_Passes_1_to_14 master handoff",
+  "next_mode": "corridor/site dossiers"
+}

@@ -1,0 +1,27 @@
+# Transmission vs Digital Export
+
+Kristal Farms compares two architectures for the **same remote generation opportunity**.
+
+## Conventional export architecture
+
+Remote generation → access roads → substations/switching → long electrical export → distant load.
+
+## Kristal architecture
+
+Remote generation → short/local electrical works → flexible compute → fibre export of digital value.
+
+This does not mean “no roads” or “no electrical lines.” Both architectures require enabling infrastructure. The question is whether the Kristal configuration can avoid or materially reduce the **long** corridors that dominate a conventional remote-export case.
+
+## What must be compared per dossier
+
+- actual road length and road class;
+- electrical voltage, substations and grid reinforcement;
+- losses and reliability requirements;
+- port/marine logistics;
+- local access road to generation/compute;
+- fibre route, landing, capacity and redundancy;
+- compute pad/power/cooling/security infrastructure;
+- environmental/rights cost and footprint;
+- financing, contingency, O&M and schedule.
+
+Pass 14 only established a structural frontier using external benchmarks. Project economics require site-specific quotations and engineering.
