@@ -1,2 +1,2 @@
 ---
-**Kristal Farms — Final Pass-14 research baseline.** Unranked screening. Public wiki is explanatory; canonical evidence/state lives in the single canonical `kristal-farms` repository.
+**Kristal Farms.** Unranked screening. This wiki is explanatory; canonical evidence and project state live in the `kristal-farms` repository.

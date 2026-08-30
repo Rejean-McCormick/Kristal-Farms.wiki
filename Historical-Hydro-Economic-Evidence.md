@@ -6,4 +6,4 @@ Some older analyses therefore differed materially depending on whether economics
 
 This is conceptually relevant to Kristal Farms because flexible compute changes the possible local-load context.
 
-It does **not** justify taking an old cost/LUEC figure and calling it current Kristal economics. Historical values retain their original year, currency, study assumptions and status.
+It does **not** justify taking an old cost/LUEC figure and calling it current Kristal Farms economics. Historical values retain their original year, currency, study assumptions and status.

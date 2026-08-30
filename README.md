@@ -1,16 +1,16 @@
-# Kristal Farms Wiki — Final Pass-14 Research Baseline
+# Kristal Farms Wiki
 
-This `.wiki` worktree is the public narrative companion to the cumulative Kristal Farms Passes 1–14 handoff.
+This repository is the public explanatory wiki for **Kristal Farms**. The canonical project data, evidence, application contracts and code live in the separate `kristal-farms` repository.
 
 Start at [[Home]].
 
-Controlling interpretation:
+Key interpretation rules:
 
-- project screening is unranked;
-- Nain-first, heat-first and village-first rules are superseded;
-- community loads have priority over compute;
-- remote new generation + flexible compute + fibre export is the core architecture under research;
-- economic benchmark outputs are structural sensitivity evidence, not site economics;
-- the next phase is corridor/site dossiers.
+- screening is unranked;
+- community and critical loads have priority over interruptible compute;
+- new remote generation + flexible compute + fibre export is the core architecture being evaluated;
+- heat recovery is optional and justified only where useful;
+- external reference projects are not Kristal Farms candidates;
+- economic benchmarks and sensitivity cases are not site costs or bankable economics.
 
-See [[Source Basis]] for canonicality rules.
+See [[Source Basis]] for evidence and authority rules.

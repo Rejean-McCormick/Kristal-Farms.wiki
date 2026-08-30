@@ -1,6 +1,6 @@
 # Port Capability and Heavy Logistics Research
 
-Passes 5–7 established a critical distinction:
+The logistics research establishes a critical distinction:
 
 > **marine access ≠ wharf capability ≠ project-cargo approval**
 

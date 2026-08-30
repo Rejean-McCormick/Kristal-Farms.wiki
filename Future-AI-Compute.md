@@ -11,4 +11,4 @@ The serviced-pad model is designed to remain useful across multiple tenant types
 - cooperatives/collectives;
 - future AI workloads.
 
-The project should build interfaces that can evolve with density and cooling technology rather than betting the entire platform on one accelerator generation or one market forecast.
+The project should build interfaces that can evolve with density and cooling technology rather than betting the entire infrastructure design on one accelerator generation or one market forecast.

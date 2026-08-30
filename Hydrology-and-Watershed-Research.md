@@ -9,7 +9,7 @@ The hydrology program is evidence-first and intentionally refuses to jump from a
 - source contracts/pipelines for basin geometry, hydrography, terrain and HYDAT observations;
 - versioned observation-series and derivation model in the Kristal Farms application data model.
 
-## What remains missing in the final research runtime
+## What remains missing in the current evidence set
 
 Full official basin/river geometry and real HYDAT time series were not completely materialized because external network/binary access was blocked.
 

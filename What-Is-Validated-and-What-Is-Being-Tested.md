@@ -9,7 +9,7 @@
 - black-box tenant boundary;
 - app-native evidence model;
 - existence of current external reference projects/sources where documented;
-- Pass-14 structural frontier method and reproducible generic stress cases.
+- structural economic-frontier method and reproducible generic stress cases.
 
 ## Evidence exists but is incomplete for project decisions
 
@@ -32,4 +32,4 @@
 
 ## Important rule
 
-A source-supported infrastructure announcement is not equivalent to completed infrastructure, and a reference project is not automatically a Kristal candidate.
+A source-supported infrastructure announcement is not equivalent to completed infrastructure, and a reference project is not automatically a Kristal Farms candidate.

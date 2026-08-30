@@ -20,4 +20,4 @@ The regulatory record recognizes energy that cannot all be integrated into local
 
 ## Nain Wind Microgrid
 
-The project provides a current logistics precedent for marine transport, storage, access roads and crane/assembly requirements. It does not make Nain a Kristal priority.
+The project provides a current logistics precedent for marine transport, storage, access roads and crane/assembly requirements. It does not make Nain a Kristal Farms priority.

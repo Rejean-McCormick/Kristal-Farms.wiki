@@ -2,7 +2,7 @@
 
 The primary economic hypothesis is not “cheap hydro” by itself. It is that some remote hydro resources become more valuable if their electricity does **not** need to be delivered to a distant southern load through a new long road/HV system.
 
-## What Pass 14 tested
+## What the economic method tests
 
 External reference projects produced broad project/funding intensity ratios:
 
@@ -20,12 +20,12 @@ A generic stress grid varied:
 - road distance: 10 / 25 / 50 / 100 km;
 - fibre distance: 100 / 250 / 500 / 933 km.
 
-Using the conservative reference pairing, 60 of 64 cases left positive **remaining unpriced Kristal budget**; four did not. This is a sensitivity result, not a success probability.
+Using the conservative reference pairing, 60 of 64 cases left positive **remaining unpriced Kristal Farms budget**; four did not. This is a sensitivity result, not a success probability.
 
 The important result is methodological: **the model can reject a configuration**. Short avoided electrical/road distances combined with very long fibre can erase the structural advantage.
 
 ## Never call the frontier “savings”
 
-Kristal-specific local infrastructure remains unpriced until a real dossier exists. The positive difference is therefore an envelope remaining before parity, not savings, NPV, ROI or bankability.
+Kristal Farms-specific local infrastructure remains unpriced until a real dossier exists. The positive difference is therefore an envelope remaining before parity, not savings, NPV, ROI or bankability.
 
 See [[Economic Architecture Frontier]].

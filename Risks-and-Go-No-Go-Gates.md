@@ -26,6 +26,6 @@ Can community priority, backup, protection and flexible compute be engineered sa
 
 ### Economics
 
-Does the Kristal architecture remain competitive after replacing broad benchmarks with real quotations and including all unpriced components?
+Does the Kristal Farms architecture remain competitive after replacing broad benchmarks with real quotations and including all unpriced components?
 
 A failed gate should stop or hold a dossier even if another dimension looks attractive.

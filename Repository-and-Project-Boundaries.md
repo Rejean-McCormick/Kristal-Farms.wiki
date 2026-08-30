@@ -1,15 +1,13 @@
 # Repository and Project Boundaries
 
-Kristal Farms uses **one canonical repository**:
+## Canonical repository
 
-`kristal-farms`
+`kristal-farms` is the single canonical repository for project documentation, data contracts, application code, pipelines, database migrations, research evidence and publishable releases.
 
-It contains research/evidence, data, PostGIS migrations, pipelines, contracts, application architecture and future implementation code.
+## Wiki repository
 
-The GitHub Wiki is intentionally separate as `Kristal_Farms.wiki`. It is an explanatory/public surface, not the technical source of truth.
+`Kristal_Farms.wiki` is a separate explanatory surface intended for human navigation and public context. It does not replace the canonical repository as the source of data, evidence state or software contracts.
 
-## Kristal/Kristals are separate
+## Authority rule
 
-Kristal Farms is not a platform dedicated to semantic Kristals. Kristals can be hosted or used elsewhere, and Kristal Farms can host workloads unrelated to Kristals. The projects are architecturally independent.
-
-The former working name “Kristal Platform / Kristal Geospatial Platform” is superseded and should not be used for the Kristal Farms application.
+When wiki prose and canonical repository state disagree, the active controlled material in `kristal-farms` governs. Historical and superseded material is retained only for provenance and must not silently re-enter active project direction.

@@ -12,4 +12,4 @@ The proper sequence is:
 
 HRDEM/other official elevation can support terrain screening, but `project_gross_head_m` and `project_net_head_m` remain null until a defined intake/conveyance/powerhouse concept exists.
 
-The platform also blocks automatic `Q × H × η → MW` calculations from incomplete screening data.
+The application also blocks automatic `Q × H × η → MW` calculations from incomplete screening data.

@@ -1,34 +1,35 @@
 # Application Data Model
 
-The research transitioned in Pass 11 from standalone “map layers as truth” toward an app-native/PostGIS model.
+Kristal Farms uses an application-native geospatial evidence model rather than treating standalone map layers as the source of truth.
 
-## Canonical objects
+## Operational source of truth
 
-A shared `core.entity` identity underpins:
+The target operational source of truth is **PostgreSQL + PostGIS**. Publication formats such as GeoJSON, MVT, PMTiles, COG and GeoPackage are derived for web, analysis or exchange.
 
-- places;
-- assets;
-- projects;
-- corridors;
-- natural features such as rivers/watersheds/reaches.
+## Core separation
 
-## Evidence model
+The model distinguishes:
 
-Research is separated into:
+- `PLACE`, `ASSET`, `PROJECT`, `CORRIDOR`, `NATURAL_FEATURE`;
+- `SOURCE`, `EVIDENCE`, `OBSERVATION`;
+- `SCENARIO`, `ASSUMPTION`, `RESULT`;
+- system configuration, ingestion jobs and releases.
 
-- `research.source` — where information came from;
-- `research.evidence` — claim/evidence object;
-- `research.observation` — measured or derived value;
-- versioned observation series/derivations;
-- screening-dimension state;
-- relations between entities/evidence.
+A valid piece of evidence may have `geometry = NULL`. Missing geometry is not repaired with invented coordinates.
 
-## System / publication
+## Canonical identity
 
-- ingestion jobs track external retrieval and blocked/retryable states;
-- dataset/algorithm registries preserve contracts and lineage;
-- `publish.*` views produce app-facing data;
-- release snapshots are immutable;
-- GeoJSON/tiles/PMTiles/COGs are derived outputs, not the primary domain model.
+Stable entity IDs allow the Explorer, QGIS, APIs, evidence relations and future engineering views to refer to the same object without copying claims into geometry.
 
-This makes missing geometry a valid state instead of an invitation to fabricate map objects.
+## Required semantics
+
+The data model enforces distinctions such as:
+
+- planning margin ≠ validated compute hosting capacity;
+- external reference ≠ Kristal Farms candidate;
+- observation ≠ assumption;
+- terrain drop ≠ project head;
+- hydrometric statistic ≠ design flow;
+- evidence completeness ≠ site ranking.
+
+See [[Explorer and Showcase]] and [[Research Layers and Map Data]].

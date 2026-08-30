@@ -1,30 +1,30 @@
 # Explorer and Showcase
 
-Passes 13–14 defined the first data-driven public application contract.
-
-## Explorer
-
-The Explorer is evidence-first. It can combine map geometry with panel-only records such as hydrology observations, screening state or economic benchmarks.
-
-Pass-14 catalog state contains **15 data-driven layers**. Important semantics include:
-
-- hydrometric stations are official station points, not project sites;
-- community points are approximate legacy centroids, not facility coordinates;
-- marine context is not heavy-lift certification;
-- external energy projects are references, not candidates;
-- screening matrix is not a score;
-- economic frontier is a structural sensitivity view, not NPV.
+Kristal Farms uses the same canonical data model for two complementary public experiences.
 
 ## Showcase
 
-The Pass-14 Showcase contains **7 scenes**:
+The Showcase is the narrative entry point. It explains the system visually: northern energy context, isolated systems, renewable references, fibre/logistics, hydro evidence and the Kristal Farms architecture.
 
-1. northern resource context;
-2. isolated community systems;
-3. connectivity;
-4. hydro evidence;
-5. Kristal architecture;
-6. economic frontier;
-7. open the Explorer.
+The story is configuration-driven rather than hard-coded around specific sites.
 
-The Showcase is configuration-driven rather than hard-coded around one village or river.
+## Explorer
+
+The Explorer is the professional geospatial interface. It is designed to expose:
+
+- data-driven layer catalog;
+- filters and timeline;
+- search and spatial selection;
+- evidence/provenance panel;
+- evidence matrix;
+- source links and metadata;
+- reproducible public release version;
+- exports and open geospatial interfaces.
+
+## Visual discipline
+
+Symbology communicates object type, validation state, role and temporal status — **not merit**. The interface must not manufacture a ranking through marker size, traffic-light colours, stars or ordering while `ranking_allowed=false`.
+
+## Scenario Studio
+
+Scenario Studio is the modeling surface for explicit assumptions and reproducible comparisons. Scenario values remain separate from observed facts and store dataset/model/assumption lineage.

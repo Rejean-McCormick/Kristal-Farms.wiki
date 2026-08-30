@@ -1,11 +1,10 @@
-### Kristal Farms — Final Research Wiki
+### Kristal Farms
 
 - [[Home]]
 - [[Résumé français|Resume Francais]]
-- [[Final Project State]]
-- [[Final Canonical Project Direction]]
-- [[Research History Passes 1 14]]
-- [[Next Phase Corridor Dossiers]]
+- [[Project State]]
+- [[Project Direction]]
+- [[Corridor Dossier Strategy]]
 
 ### Core architecture
 - [[The Core Idea]]
@@ -19,7 +18,7 @@
 - [[Heat Recovery and Community Energy]]
 - [[Cold Climate Cooling]]
 
-### Deployment / network
+### Deployment and logistics
 - [[Pilot Geography and Expansion]]
 - [[From One Site to a Northern Network]]
 - [[Ports Maritime Logistics and Mobile Campus]]
@@ -29,7 +28,7 @@
 - [[Real Northern Project Logistics Precedents]]
 - [[Harmonious Deployment]]
 
-### Hydro / evidence
+### Hydro and evidence
 - [[Hydro Resource Atlas]]
 - [[Hydrology and Watershed Research]]
 - [[Topography and Head Screening]]
@@ -48,7 +47,7 @@
 - [[Working Economic Examples]]
 - [[Quebec Data Centre Regulatory Context 2026]]
 
-### Platform / openness
+### Application and data
 - [[Application Data Model]]
 - [[Explorer and Showcase]]
 - [[Research Layers and Map Data]]
@@ -58,7 +57,7 @@
 - [[Source Basis]]
 - [[Risks and Go No Go Gates]]
 
-### Long-term / adjacent
+### Long-term and adjacent
 - [[Human Infrastructure]]
 - [[Communities Languages and Dignity]]
 - [[International Learning and Universities]]
@@ -68,5 +67,4 @@
 - [[FAQ]]
 - [[Glossary]]
 - [[Contributing]]
-
 - [[Repository and Project Boundaries]]

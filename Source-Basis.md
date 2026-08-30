@@ -1,28 +1,19 @@
 # Source Basis
 
-## Controlling hierarchy
+Kristal Farms uses an evidence hierarchy so that current claims can be traced to their basis.
 
-When materials disagree, use this order:
+## Practical authority order
 
-1. final canonical project direction;
-2. current owner-direction records;
-3. current control documents (`PROJECT_STATE`, `DOCUMENT_AUTHORITY`, `CLAIMS_TO_VALIDATE`, `SOURCE_TRACEABILITY`, `QA_REPORT`);
-4. app-native canonical data/evidence/release state;
-5. current technical/research documents;
-6. processed pass outputs / immutable release artifacts;
-7. legacy partner packages, raw tiers, Nain-first, village-first, heat-first and old wiki material — provenance only unless revalidated.
+1. current owner/project direction for intended architecture and scope;
+2. legislation, regulators, governments and rights-holder/community authorities for matters within their authority;
+3. utilities, operators and official technical datasets for infrastructure and operating facts;
+4. engineering studies, academic work and qualified consultants;
+5. companies, carriers and vendors for their own systems and commercial statements;
+6. reputable secondary reporting for context;
+7. historical or legacy project material for provenance only unless revalidated.
 
-## Important superseded concepts
+## Source rule
 
-- Nain-first/Tier ranking;
-- universal heat-first siting;
-- universal village-first compute placement;
-- spare existing village-grid MW as central compute supply;
-- legacy “no-go” labels as current legal/environmental prohibitions;
-- historical hydro MW/cost as current project values.
+A source is authoritative only for the claim it actually supports. A published coordinate does not prove buildability; a planning margin does not prove hosting capacity; a managed port does not prove heavy-lift capacity; a project benchmark does not prove a site cost.
 
-## External source families used in the research
-
-Examples include WSC/ECCC/HYDAT, CEHQ, GRHQ, Natural Resources Canada elevation/hydrography, Hydro-Québec/Régie filings, Newfoundland & Labrador Hydro/government material, Nunatsiavut/KRG/Makivvik sources, Canadian Hydrographic Service sailing directions, CRTC telecom funding decisions and operator service documents.
-
-Every specific project dossier must refresh dated sources before decision use.
+Conflicting sources remain conflicting until the definitions and authority are reconciled.

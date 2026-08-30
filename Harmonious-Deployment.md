@@ -1,22 +1,37 @@
 # Harmonious Deployment
 
-Kristal Farms should scale through learning rather than attempting to build the entire northern-network vision at once.
+Kristal Farms should scale through measured learning rather than attempting to build the full northern-network vision at once.
 
 ## Operating loop
 
-**design/build → operate → measure → correct → standardize → replicate/scale**
+**design/build → operate → measure → correct → standardize → replicate or scale**
 
-A pilot should prove interfaces and operating assumptions:
+## Pilot geography
 
-- generation and community-priority interface;
-- serviced compute pad;
-- cooling and heat-use performance;
-- fibre reliability;
-- marine/local logistics;
-- workforce/maintenance model;
-- governance process;
-- actual economics.
+Côte-Nord is the preferred pilot/learning geography because it can combine northern operating conditions with comparatively practical access, services and marine logistics. The pilot is intended to prove the architecture and operating model, not to pre-select the long-term northern deployment geography.
 
-Compute can expand pad by pad. Hydro/renewable assets can also be small, medium or larger where justified.
+Longer-term deployment is oriented farther north through Québec and Labrador, where road and high-voltage remoteness may create the strongest structural advantage.
 
-The exact enabling sequence is site-dependent; older “wind first” or “heat first” sequences are reference ideas, not mandatory rules.
+## What a pilot should prove
+
+- generation performance and seasonal constraints;
+- protected community/critical-load interface where relevant;
+- serviced compute-pad interfaces;
+- cooling, metering and security operations;
+- fibre reliability, capacity and serviceability;
+- marine/local logistics and maintenance;
+- environmental and rights/governance processes;
+- workforce and operating model;
+- actual construction and operating costs;
+- whether optional heat recovery has a justified use;
+- whether digital export retains an advantage after project-specific costs are included.
+
+No energy technology, compute location or heat-reuse sequence is universally prescribed. Generation-side, community/port-side and split compute layouts remain valid depending on site evidence.
+
+## Decision gate
+
+After each major stage, the next decision should be explicit:
+
+> **repeat, adjust, scale, relocate, pause or stop.**
+
+Compute can expand pad by pad. Generation should expand only where the evidence supports it.

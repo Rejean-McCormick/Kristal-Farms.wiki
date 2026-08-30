@@ -1,29 +1,23 @@
 # Research Layers and Map Data
 
-The earlier passes used one GeoJSON research layer per topic. Those layers remain useful provenance and reproducible ingest artifacts, but the final operating model is app-native.
+Kristal Farms preserves raw and intermediate geospatial research for provenance, but the application does not treat every research file as a permanent map layer.
 
-## Historical research-layer era
+## Data roles
 
-Passes 1–10 built structured layers for communities, rivers, ports, energy, telecom, environment, hydrology, topography, corridors and economics. Those files helped enforce evidence discipline and recover legacy 2026 material.
+- **raw/source** — faithful acquisition or transcription of source material;
+- **research** — evidence, observations, questions and incomplete objects;
+- **core** — validated canonical entities and relationships;
+- **scenario** — explicit assumptions and modeled alternatives;
+- **publish** — controlled views and release artifacts for the application.
 
-## Current model
+Analysis request windows, ingestion jobs and readiness gates are system/research objects, not natural features or project boundaries.
 
-From Pass 11 onward:
+## Geometry discipline
 
-- canonical entity IDs are stable;
-- facts/evidence/observations are stored independently of geometry;
-- system ingestion jobs replace “fake placeholder geography”;
-- publish views generate map/application data;
-- catalog configuration controls how each dataset appears in the Explorer.
+- station point ≠ river;
+- station point ≠ basin;
+- approximate community centroid ≠ port or project coordinate;
+- conceptual corridor ≠ mapped route;
+- service relationship ≠ cable geometry.
 
-## Geometry semantics
-
-Every geometry must state what it represents. Examples:
-
-- official hydrometric station point;
-- approximate community centroid;
-- actual facility geometry;
-- research request window;
-- conceptual corridor with no geometry.
-
-Map convenience must never silently change evidence meaning.
+Where authoritative geometry is unavailable or unreviewed, the correct geometry is `NULL`.

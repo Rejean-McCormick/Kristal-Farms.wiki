@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions should preserve the evidence discipline of the final research baseline.
+Contributions should preserve the evidence discipline of the current evidence baseline.
 
 ## Before adding a claim
 

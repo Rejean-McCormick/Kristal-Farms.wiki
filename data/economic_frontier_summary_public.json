@@ -1,5 +1,5 @@
 {
-  "release": "2026.08.30-pass14",
+  "release": "2026.08.30",
   "screening_mode": "unranked",
   "ranking_allowed": false,
   "summary": {
@@ -18,7 +18,7 @@
   "warnings": [
     "Reference project ratios are not site estimates.",
     "Fibre values are CRTC funding-intensity proxies, not proven total construction costs.",
-    "Unpriced Kristal-specific infrastructure remains outside the calculated headroom.",
+    "Unpriced Kristal Farms-specific infrastructure remains outside the calculated headroom.",
     "No generation capex, project revenue, tax, financing, transmission losses, compute hardware or full O&M model is included.",
     "Do not call these values savings, NPV or ROI."
   ]

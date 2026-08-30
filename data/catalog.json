@@ -1,5 +1,5 @@
 {
-  "version": "pass14.0",
+  "version": "2026.08.30",
   "generated_at": "2026-08-30",
   "screening_mode": "unranked",
   "ranking_allowed": false,
@@ -267,7 +267,7 @@
         "public": true
       },
       "semantics": {
-        "external_reference_not_kristal_candidate": true,
+        "external_reference_not_kristal_farms_candidate": true,
         "ranking_allowed": false
       }
     },

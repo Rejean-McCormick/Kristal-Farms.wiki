@@ -1,11 +1,11 @@
 {
-  "version": "pass14.0",
+  "version": "2026.08.30",
   "generated_at": "2026-08-30",
   "screening_mode": "unranked",
   "ranking_allowed": false,
-  "story_id": "kristal-core-thesis",
+  "story_id": "kristal-farms-core-thesis",
   "title": "Kristal Farms — Northern Energy-to-Compute Atlas",
-  "design_reference_image": "data/examples/pass13/kristal_farms_corridor_nordique_integre_design_reference.png",
+  "design_reference_image": "images/kristal_farms_corridor_nordique_integre_design_reference.png",
   "design_reference_semantics": "conceptual_only_not_data_source",
   "scenes": [
     {
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "id": "kristal-architecture",
+      "id": "kristal-farms-architecture",
       "title": "New generation → protected community interface → flexible compute → fibre",
       "camera": {
         "preset": "architecture-diagram"
@@ -104,8 +104,8 @@
       "narrative_key": "economic_frontier",
       "claims": [
         "Reference projects show long transmission and northern roads can carry very large infrastructure burdens.",
-        "The frontier is not a site NPV: fibre values are funding proxies and Kristal-specific pads, local electrical works, ports and landings remain unpriced.",
-        "Some short-export/long-fibre stress cases do not show conservative headroom; Kristal is not assumed to win everywhere."
+        "The frontier is not a site NPV: fibre values are funding proxies and Kristal Farms-specific pads, local electrical works, ports and landings remain unpriced.",
+        "Some short-export/long-fibre stress cases do not show conservative headroom; Kristal Farms is not assumed to win everywhere."
       ]
     },
     {

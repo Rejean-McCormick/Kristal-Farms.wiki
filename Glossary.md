@@ -1,18 +1,16 @@
 # Glossary
 
-**Kristal Farms** — northern energy/compute/logistics architecture documented in this wiki.
-
-**Kristal** — separate portable semantic knowledge-object concept; not the same as Kristal Farms.
+**Kristal Farms** — northern energy/compute/fibre/logistics architecture documented in this wiki.
 
 **Serviced compute pad** — site/pad providing physical interfaces such as power, cooling, fibre, security and logistics while tenant systems remain tenant-controlled.
 
-**Black-box tenancy** — host manages physical services without requiring access to tenant application data, models, keys or payloads.
+**Black-box tenancy** — commercial/data-sovereignty boundary in which the host manages physical services without requiring access to tenant application data, models, keys or payloads.
 
 **Community-priority interface** — electrical/governance arrangement ensuring critical community loads take priority over interruptible compute.
 
 **Generation-adjacent compute** — compute located near generating works.
 
-**Village/port-adjacent compute** — compute located near community/logistics/heat users, with a longer electrical connection to generation.
+**Community/port-adjacent compute** — compute located near community/logistics/heat users, with a longer electrical connection to generation.
 
 **Hybrid architecture** — split of compute/shared infrastructure between generation-side and community-side locations.
 
@@ -24,7 +22,7 @@
 
 **Design flow** — engineering hydrologic input selected for a defined project concept; not automatically derived from a mean-flow number.
 
-**Remaining unpriced Kristal budget** — Pass-14 break-even envelope remaining after reference conventional/export components and a fibre funding proxy; not project savings.
+**Remaining unpriced Kristal Farms budget** — break-even envelope remaining after selected reference conventional/export components and an explicitly scoped digital-export proxy; not project savings.
 
 **UNPRICED** — explicit state for a cost not yet known; never silently treated as zero.
 

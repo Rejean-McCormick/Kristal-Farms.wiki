@@ -2,7 +2,7 @@
 
 Human infrastructure is a **long-term layer**, not required to justify the first energy/compute node.
 
-If the physical platform creates durable value, it can support better northern housing, training, health, food systems, recreation, civic space and professional capacity.
+If the physical infrastructure creates durable value, it can support better northern housing, training, health, food systems, recreation, civic space and professional capacity.
 
 The immediate project relevance is practical:
 

@@ -2,7 +2,7 @@
 
 Kristal Farms est une architecture nordique d'accès aux ressources hydroélectriques et renouvelables.
 
-L'idée centrale est de **déplacer la charge informatique vers l'énergie** et d'exporter la valeur produite par fibre, plutôt que de construire automatiquement de longues routes et de longues lignes électriques à haute tension pour transporter l'énergie vers le sud.
+L'idée centrale est de **déplacer la charge informatique vers l'énergie** et d'exporter la valeur produite par fibre, plutôt que de construire automatiquement de longues routes et de longues lignes électriques à haute tension pour transporter l'énergie vers des centres de charge éloignés.
 
 L'architecture de référence est :
 
@@ -10,10 +10,10 @@ L'architecture de référence est :
 
 Les besoins communautaires et critiques ont priorité sur le calcul interruptible. Les serveurs peuvent être près de la centrale, près du village/port, ou répartis entre les deux.
 
-La chaleur des serveurs est un coproduit utile lorsqu'un vrai besoin local justifie le réseau thermique; la règle universelle « heat-first » est superseded; la chaleur reste un coproduit à valoriser seulement lorsqu'un besoin réel justifie le réseau thermique.
+La chaleur des serveurs est un coproduit : elle est valorisée lorsqu'un besoin thermique réel justifie le coût et la complexité du système de récupération et de distribution.
 
-La phase de recherche générale s'est terminée à la Passe 14. Il n'y a **aucun classement actif de sites**. Nain est un ancien cas d'application/référence, pas le premier site sélectionné.
+Il n'y a **aucun classement actif de sites**. La Côte-Nord est la géographie privilégiée pour un pilote/apprentissage, tandis que la thèse à plus long terme vise aussi des ressources plus au nord au Québec et au Labrador.
 
-La prochaine phase consiste à produire quelques dossiers réels de corridor/site : hydrologie et géométrie officielles, environnement et droits/gouvernance, logistique portuaire réelle, fibre, conception électrique, devis et économie de projet.
+Le développement doit maintenant se faire par dossiers réels de corridor/site : hydrologie et géométrie officielles, environnement, droits et gouvernance, logistique portuaire, fibre, conception électrique, devis et économie de projet.
 
-Voir [[Final Project State]], [[Final Canonical Project Direction]] et [[Next Phase Corridor Dossiers]].
+Voir [[Project State]], [[Project Direction]] et [[Corridor Dossier Strategy]].

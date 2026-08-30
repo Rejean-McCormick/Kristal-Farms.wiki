@@ -1,31 +1,22 @@
 # Economic Architecture Frontier
 
-Pass 14 is a **structural break-even test**, not a bankable financial model.
+The economic frontier is a **structural break-even test**, not a bankable financial model.
 
-## Reference bands
+It compares enabling-infrastructure burdens for two monetization paths around a remote generation opportunity:
 
-The engine uses external project/funding ratios for long transmission, northern road and fibre funding intensity. Every benchmark is marked `reference_only`, `proxy_only` or `context_only`; none is usable as a site estimate.
+- conventional electrical export: access + substations/transmission + distant load;
+- Kristal Farms: local electrical works + flexible compute + fibre export.
 
-## Frontier method
+## Benchmark discipline
 
-For a generic distance case:
+Published transmission projects, northern road studies and fibre funding decisions provide external reference context. Their ratios have different scopes and cannot be promoted directly into site estimates.
 
-`conventional reference = HV distance × transmission reference + road distance × road reference`
+Unknown Kristal Farms-specific costs remain `UNPRICED`, including pad/site work, local electrical systems, port upgrades, fibre landing/terminal, local access, storage/backup, O&M, financing, contingency and project-specific environmental/rights costs.
 
-`digital-export reference = fibre distance × fibre funding-intensity proxy`
+## Generic sensitivity frontier
 
-The difference is called **remaining unpriced Kristal budget** because major Kristal-specific infrastructure is still missing.
+The current 64-case distance grid demonstrates that the method can produce both positive and negative headroom depending on how much long road/HV infrastructure is avoided and how much new fibre is required. It is not a statistical sample and the share of positive cases is not a probability of project success.
 
-## 64-case result
+A positive difference is called **remaining unpriced Kristal Farms budget**, not savings.
 
-The stress grid produced 60/64 conservative-positive cases and four conservative non-positive cases. This is not a 94% success probability. It only demonstrates that the architecture's structural advantage grows with avoided road/HV burden and can disappear when avoided export is short and fibre is very long.
-
-## Explicitly blocked outputs
-
-- project NPV;
-- project IRR;
-- bankability;
-- “net savings” claim;
-- site ranking.
-
-Those require real corridor/site inputs.
+Project economics require real distances, engineering, quotations, commercial terms and regulatory analysis within a corridor/site dossier.

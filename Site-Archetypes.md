@@ -1,6 +1,6 @@
 # Site Archetypes
 
-Kristal Farms no longer assumes a universal village-first layout.
+Kristal Farms no longer assumes a universal single-location layout.
 
 ## 1. Generation-adjacent compute
 
