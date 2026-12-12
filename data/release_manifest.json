@@ -4,5 +4,19 @@
   "screening_mode": "unranked",
   "ranking_allowed": false,
   "canonical_repository": "kristal-farms",
-  "role": "public explanatory wiki"
+  "role": "public explanatory wiki",
+  "working_baseline": "2026-08-31",
+  "wiki_sync": "2026-12-12",
+  "notes": [
+    "Public release 2026.08.30 and working project baseline 2026-08-31 are distinct states.",
+    "International tenancy governance framework is current; the r2 jurisdiction overlay remains PROPOSED_C0_ADOPTION until explicit C0 decision.",
+    "International 12 is research only and does not claim tenant commitments.",
+    "Mine infrastructure reuse and mine-pit pumped storage are exploratory research; no mine is selected.",
+    "ADR-0024 and ADR-0025 are proposed, not deployed or economically validated.",
+    "Historical public catalog, story and economic artifacts are not recomputed for offline workload profiles."
+  ],
+  "owner_direction_overlays": [
+    "2026-10-12",
+    "2026-11-10"
+  ]
 }

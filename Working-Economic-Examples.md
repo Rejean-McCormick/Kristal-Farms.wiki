@@ -12,3 +12,5 @@ The current economic method uses a stricter rule:
 6. NPV/IRR are blocked until a real dossier exists.
 
 Use [[Economic Architecture Frontier]] for the current economic method.
+
+These are historical connected/hydro scenario examples, not business cases for [[Kristal Wink]] or [[Autonomous Batch Farm]].

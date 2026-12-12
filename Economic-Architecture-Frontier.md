@@ -24,3 +24,5 @@ Project economics require real distances, engineering, quotations, commercial te
 ## Scope of existing results after 2026-10-12
 
 These calculations concern the **fibre-export scenario** defined when the test was built. They do not include the proposed single-turbine [[Kristal Wink]], offline Kristal delivery, checkpoint efficiency, demand for Kristals or collective revenue allocation. A separate cost/revenue model is required before claiming profitability without high-capacity fibre.
+
+The proposed [[Autonomous Batch Farm]] also requires a separate equal-quality comparison of fibre, satellite/hybrid and physical delivery: cost and kWh per accepted job, end-to-end delay, storage, logistics, interruptions and security. No new frontier results are claimed.

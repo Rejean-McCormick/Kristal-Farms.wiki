@@ -29,3 +29,5 @@ The important result is methodological: **the model can reject a configuration**
 Kristal Farms-specific local infrastructure remains unpriced until a real dossier exists. The positive difference is therefore an envelope remaining before parity, not savings, NPV, ROI or bankability.
 
 See [[Economic Architecture Frontier]].
+
+The structural comparison above concerns the connected architecture. Offline profiles require new equal-scope costs, accepted output quality and delivery delays; no pre-fibre profit is established.

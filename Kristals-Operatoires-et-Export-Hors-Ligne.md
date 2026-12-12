@@ -30,3 +30,7 @@ Un transfert de Kristals requiert des identifiants logiques stables, des version
 Le transport physique ne garantit ni la fraîcheur, ni la livraison immédiate, ni la validité des résultats. La valeur commercialisable et la rentabilité avant fibre exigent des mesures de qualité, de coût de production, de délai de livraison et de demande réelle.
 
 Voir [[Kristal Wink]], [[Fibre as the Export Corridor]], [[Future AI Compute]] et [[Glossary]].
+
+## Extension du 10 novembre 2026
+
+Le profil [[Autonomous Batch Farm]] propose des calculs locaux plus longs, avec données préchargées, réseau interne rapide, checkpoints et livraison différée. L'ADR-0025 est proposé; aucun protocole Kristal v10 opérationnel ni service commercial n'est déclaré.

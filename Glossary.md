@@ -1,10 +1,28 @@
 # Glossary
 
-**Kristal Farms** — northern renewable-energy, interruptible-compute and knowledge-crystallization architecture; supports portable Kristal and connected/fibre service profiles.
+**As of:** 2026-09-01
 
-**Serviced compute pad** — site/pad providing physical interfaces such as power, cooling, fibre, security and logistics while tenant systems remain tenant-controlled.
+**Kristal Farms** — northern renewable-energy/compute/fibre/logistics architecture documented in this wiki.
 
-**Black-box tenancy** — commercial/data-sovereignty boundary in which the host manages physical services without requiring access to tenant application data, models, keys or payloads.
+**Serviced compute pad** — site/pad providing physical interfaces such as power, cooling, fibre, security, telemetry and logistics while the tenant-control boundary is defined by contract.
+
+**Tenant-controlled encrypted environment** — normative confidentiality model in which tenant private systems remain encrypted/content-blind to routine Kristal Farms operations.
+
+**Black-box tenancy** — commercial shorthand for a tenant-controlled encrypted environment; not immunity from law, safety access or infrastructure telemetry.
+
+**Content-blind operations** — normal operation of power, cooling, facility, fibre and service telemetry without routine access to private application content or decryption keys.
+
+**Responsible international tenancy** — project framework that screens jurisdiction, legal counterparty, beneficial ownership/effective control, sanctions/trade exposure and institutional risk before access.
+
+**Eligibility state** — categorical counterparty state: `ELIGIBLE`, `ENHANCED_DUE_DILIGENCE`, `SUSPENDED` or `INELIGIBLE`.
+
+**Counterparty** — the specific legal entity and control structure seeking a commercial relationship; not a nationality or population.
+
+**Effective control** — persons/entities exercising real control over a legal counterparty, distinct from nominal registration alone.
+
+**International 12** — 12-slot `RESEARCH_ONLY` planning portfolio used to test prospective tenant/operator requirement profiles; not 12 commitments.
+
+**Distributed international resilience** — diversification across tenants, jurisdictions, carriers, ports and sites to reduce concentration risk; not a defence alliance or guarantee.
 
 **Community-priority interface** — electrical/governance arrangement ensuring critical community loads take priority over interruptible compute.
 
@@ -14,6 +32,18 @@
 
 **Hybrid architecture** — split of compute/shared infrastructure between generation-side and community-side locations.
 
+**Mine infrastructure reuse** — research into reusing underground/industrial or surface mining assets as optional enabling infrastructure.
+
+**Surface brownfield reuse** — reuse of disturbed mine/industrial land, roads, camps, workshops or utilities where current condition, rights and restoration obligations permit.
+
+**STEP / pumped-storage hydropower (PSH)** — storage that pumps water uphill and later generates on release; shifts energy in time and does not create net generation.
+
+**Mine-pit reservoir** — open-pit excavation researched as a possible upper/lower storage reservoir; a pit is not automatically usable storage.
+
+**Usable cycled volume** — water volume that can actually be moved between defined operating levels; not total pit excavation volume.
+
+**Hydraulic head** — water-level/energy difference for a defined hydraulic system; mine depth is not automatically head.
+
 **Evidence matrix** — record of research maturity by dimension; not a site score.
 
 **Terrain drop** — change in elevation over an analyzed reach; not project hydraulic head.
@@ -22,20 +52,20 @@
 
 **Design flow** — engineering hydrologic input selected for a defined project concept; not automatically derived from a mean-flow number.
 
-**Remaining unpriced Kristal Farms budget** — break-even envelope remaining after selected reference conventional/export components and an explicitly scoped digital-export proxy; not project savings.
+**Remaining unpriced Kristal Farms budget** — break-even envelope remaining after selected reference components and an explicitly scoped digital-export proxy; not project savings.
 
 **UNPRICED** — explicit state for a cost not yet known; never silently treated as zero.
 
 **Corridor** — research grouping unless real infrastructure geometry is separately evidenced; not automatically a route.
 
-**Kristal Wink** — proposed elementary cell (possibly one wind turbine) with energy-responsive offline-capable AI compute, durable Kristal storage, and a small operational/safety energy reserve.
+**Implemented workspace** — Observatory domain surface with a dedicated current component/behavior.
 
-**Kristal** — structured, versioned knowledge/intellectual-work unit with explicit contexts and orientations; the portable/offline product direction is proposed and subject to protocol definition.
+**Scaffold workspace** — governed Observatory shell/framing exists, but domain functionality is not yet a completed product.
 
-**Kristal opératoire** — candidate future validated process compiled/crystallized for repeatable local execution, with declared domain, authority and fallbacks; not a blanket correctness claim.
+**Kristal Wink** — proposed single-turbine, wind-following local AI and storage cell; not a guarantee of critical village autonomy.
 
-**Hibernation** — safe suspension of nonessential compute and checkpoint of work when energy or community needs require it.
+**Kristal / operational Kristal** — proposed portable knowledge object / validated executable procedure with provenance, version, integrity and authority; no production protocol is established.
 
-**Assemblée des fondateurs** — proposed body to set/change common governance parameters under a charter yet to be agreed; not a substitute for rights-holder/community authority.
+**Autonomous Batch Farm** — proposed local cluster for deferred workloads with preloaded inputs, checkpointing, fast internal networking and qualified delayed delivery.
 
-**Offline-first export** — Kristals delivered asynchronously (network opportunity or protected physical media); not a promise of zero connectivity or zero latency.
+**Founders assembly (Assemblée des fondateurs)** — proposed common governance framework with limited authority; local rights and lawful consent remain binding.

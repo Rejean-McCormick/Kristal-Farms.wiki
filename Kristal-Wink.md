@@ -46,3 +46,7 @@ Le principe social est : **les besoins vitaux de la communauté passent avant la
 - Acheteurs, qualité des Kristals, transferts sécurisés, coût par Kristal utilisable et seuil de rentabilité **avant** fibre haut débit.
 
 L'expression « cellule autonome » désigne sa capacité de travailler localement de façon intermittente, **pas** une preuve d'autonomie énergétique intégrale du village ni de rentabilité établie.
+
+## Profil complémentaire du 10 novembre 2026
+
+[[Autonomous Batch Farm]] vise des travaux locaux de plus grande ampleur. Il ne remplace pas le Wink et ne prouve ni l'entraînement distribué entre fermes isolées ni la rentabilité hors fibre.

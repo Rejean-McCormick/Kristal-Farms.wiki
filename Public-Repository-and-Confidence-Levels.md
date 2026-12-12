@@ -1,20 +1,49 @@
 # Public Repository and Confidence Levels
 
-Kristal Farms is designed to expose uncertainty rather than hide it.
+**Status:** Publication discipline  
+**As of:** 2026-08-31  
+**Canonical basis:** evidence controls, policy/security boundaries and publishing architecture  
+**Public limits:** not all valid project evidence is public evidence
+
+Kristal Farms is designed to expose uncertainty while protecting restricted governance/security material.
 
 ## Confidence / evidence classes
 
 Typical states include:
 
-- **authoritative current** — current government/utility/operator source;
-- **historical authoritative** — valid dated study/reference, not current design;
-- **derived** — calculated from identified source data and algorithm;
-- **scenario assumption** — explicit input to a model, not observation;
-- **legacy/unverified** — historical project material retained for provenance;
-- **unknown / research required** — deliberately unresolved.
+- **authoritative current**;
+- **historical authoritative**;
+- **derived**;
+- **scenario assumption**;
+- **legacy/unverified**;
+- **unknown / research required**.
 
-## Public release discipline
+## Public vs restricted classification
 
-Legacy site tiers are excluded from the public community release so the UI cannot accidentally recreate a ranking that has been superseded.
+Before publication, ask whether a record contains:
 
-The public atlas should allow users to inspect the source/evidence behind a visible fact whenever practical.
+- sensitive counterparty due-diligence evidence;
+- beneficial ownership/control details;
+- sanctions/trade/legal working analysis;
+- private tenant requirements;
+- exact security/access information;
+- other data that should remain restricted by policy or contract.
+
+The public portfolio should expose only approved derived fields. Eligibility files remain restricted even when a high-level public status is publishable.
+
+## Release discipline
+
+A public artifact should have:
+
+- a version/date;
+- provenance/source basis;
+- status/limits;
+- a declared place in the applicable publication process.
+
+The current International 12 public JSON is consumed by the app but has not yet been reconciled into the canonical public release manifest. Treat it as a working research update until that control is fixed.
+
+## Ranking discipline
+
+Legacy site tiers remain excluded from the public community release so the UI cannot silently recreate ranking. Evidence confidence is not merit.
+
+The public Observatory should let users inspect source/evidence behind visible facts whenever practical.

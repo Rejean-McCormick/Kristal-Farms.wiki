@@ -8,7 +8,7 @@ Remote generation → access roads → substations/switching → long electrical
 
 ## Kristal Farms architecture
 
-Remote generation → short/local electrical works → flexible compute → **portable Kristals for deferred work**, or **fibre-connected service** for bandwidth-sensitive workloads.
+Remote generation → short/local electrical works → flexible compute → fibre export of digital value.
 
 This does not mean “no roads” or “no electrical lines.” Both architectures require enabling infrastructure. The question is whether the Kristal Farms configuration can avoid or materially reduce the **long** corridors that dominate a conventional remote-export case.
 

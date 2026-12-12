@@ -1,8 +1,15 @@
 # Québec Data-Centre Regulatory Context — 2026
 
-In the current evidence snapshot, Québec docket **R-4333-2026** remained active.
+**Status:** Regulatory research snapshot  
+**Verified:** 2026-09-01  
+**Canonical basis:** project regulatory research; official Régie de l'énergie docket  
+**Public limits:** proposed tariff/framework terms are not final decisions unless the regulator says so
 
-Hydro-Québec had proposed a new framework for large data-centre loads, including an average price around **C$0.13/kWh** for data centres at or above 5 MW and continued selection/allocation rules, subject to regulatory approval.
+The official Régie de l'énergie docket **R-4333-2026** was still shown as **“En cours”** at the 2026-09-01 verification point:
+
+https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026
+
+The project research tracks a Hydro-Québec proposal for large data-centre loads, including an indicative average price around **C$0.13/kWh** for loads at or above 5 MW and related selection/allocation rules. In this wiki, those terms remain **proposal/docket context**, not a final regulatory decision.
 
 ## Kristal Farms-specific open question
 
@@ -16,4 +23,4 @@ Current research state:
 - selection-process applicability: unresolved;
 - exemption: **not assumed**.
 
-A corridor dossier must obtain legal/utility analysis for the actual ownership, generation, community-service and compute arrangement.
+A corridor dossier must obtain current legal/utility analysis for the actual ownership, generation, community-service and compute arrangement.

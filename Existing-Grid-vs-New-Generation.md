@@ -23,4 +23,4 @@ A separate question asks:
 
 The conceptual direction is:
 
-> **develop new remote generation + protect community priority + colocate flexible compute + export data over fibre.**
+> **develop new remote generation + protect community priority + colocate flexible compute + export portable Kristals or connected services as required.**

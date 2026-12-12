@@ -12,3 +12,5 @@ One proposed elementary node is the **[[Kristal Wink]]** — a single wind turbi
 The design is a **resource-access and community-resilience hypothesis**, not merely a cold-climate data-centre proposal. Roads, towers, cables, logistics, energy electronics, safety, cooling, rights and costs still matter. Comparison with traditional electrical export must use equivalent scope and evidence; earlier fibre-dependent economic scenarios remain historical scenario results and cannot be transferred unmodified to a Wink.
 
 See [[Energy Hosting Architecture]], [[Kristals Operatoires et Export Hors Ligne]], [[Gouvernance Collective et Assemblee des Fondateurs]] and [[Economic Architecture Frontier]].
+
+A third proposed profile, [[Autonomous Batch Farm]], extends delayed delivery to larger local batch workloads; internal cluster networking remains distinct from external connectivity. No multi-site synchronous training feasibility is established.

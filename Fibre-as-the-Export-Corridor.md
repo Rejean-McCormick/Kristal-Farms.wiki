@@ -1,26 +1,49 @@
-# Fibre as the Export Corridor — workload-dependent
+# Fibre as the Export Corridor
 
-**Updated 2026-10-12.** Fibre remains a major export corridor for **connected compute tenancy**, but it is **no longer a universal dependency** for *offline-first Kristal production*. The earlier fibre-first economic studies still describe a valid **connected-service scenario**; they do not prove that every Wink needs high-capacity fibre.
+**Status:** Core architecture requirement  
+**As of:** 2026-08-31  
+**Canonical basis:** project state and international mobilization strategy  
+**Public limits:** community telecom context is not compute-grade service evidence
 
-## Two profiles
+Fibre is the infrastructure that exports **connected digital value** after electricity is consumed locally. It is not a universal prerequisite for deferred crystallization or autonomous batch work.
 
-- **Connected/fibre-intensive:** interactive workloads, tenant infrastructure, frequent large transfers and latency/SLA-sensitive services require a specified provider, route, capacity and reliability.
-- **Deferred crystallization:** an authorized local AI can create and store Kristals offline, then send them over opportunistic links or ship cryptographically protected, integrity-checked media via air/sea. During a fibre outage, this work may continue subject to energy, input data, authorizations and local models; delivery and updates can be delayed.
+## What must be evidenced
 
-Offline-first **does not mean zero communications**: maintenance, security response, key rotation, contractual exchange, software updates and telemetry may still need some connectivity, and every profile must document those needs. Transport media, chain of custody, encryption, authentication, versioning and loss/recovery procedures are required for secure shipment.
+- actual carrier/backbone;
+- route and landing geometry;
+- capacity and upgrade path;
+- physically diverse routing where feasible;
+- dark fibre/wholesale/wavelength/Ethernet/IP or other applicable standard service;
+- commercial terms;
+- latency and peering requirements;
+- reliability/SLA;
+- repair strategy, northern spares and restoration time;
+- permits, shore-end works and marine constraints where applicable.
 
-## Evidence needed when fibre is required
+## Multi-operator resilience
 
-- actual carrier/backbone, route and landing geometry;
-- capacity, upgrade path, diversity, repair, commercial terms and SLA;
-- latency/reliability and operational continuity requirements;
-- shore-end constraints, permissions and marine works if applicable.
+The international direction seeks to avoid dependence on one carrier or one physical route. Where feasible, dossiers should test multiple operators, diverse paths and multiple interconnection points.
 
-## Evidence needed for offline delivery
+This is a resilience requirement, not a requirement for Kristal Farms to own a proprietary telecom network.
 
-- expected Kristal output volume and transfer/storage cost;
-- end-to-end authenticity, confidentiality, fragment completeness and recovery;
-- buyer requirements for freshness, latency, lawful export, data governance and delivery;
-- total economics including logistics and offline maintenance.
+## No mandatory shared tenant data plane
 
-The integrated atlas must not invent telecom geometry. Existing northern telecom references remain contextual evidence, not assured hosting capacity. See [[Kristals Operatoires et Export Hors Ligne]] and [[Economic Architecture Frontier]].
+Kristal defines the service requirement; carriers and tenants define transport/application architectures. Tenants do not need a common Kristal data protocol or mandatory shared data plan.
+
+## Current evidence discipline
+
+The atlas can represent a community’s telecom context without inventing cable geometry. Operating, planned, interim and unresolved states remain separate.
+
+A fibre marker is not evidence that a multi-MW compute tenant can obtain the required route, capacity, SLA or repair model at a proposed site.
+
+## Three workload profiles (direction overlays: 2026-10-12 and 2026-11-10)
+
+| Profile | Workload | External delivery |
+|---|---|---|
+| [[Kristal Wink]] | Proposed single-turbine, wind-following interruptible AI cell | Opportunistic digital links or authenticated encrypted media |
+| [[Autonomous Batch Farm]] | Proposed local training/fine-tuning, simulation and large batch jobs lasting days or weeks | Optional lightweight satellite supervision and deferred bulk delivery by road, air, sea or network |
+| Connected Farm / serviced pads | Interactive, continuous or frequently synchronized workloads | Qualified fibre or other telecom meeting actual SLA |
+
+External fibre is workload-dependent; fast **internal** GPU/storage networking may still be essential. Community and critical loads have priority; independent electrical/thermal safety and tenant confidentiality remain mandatory. Neither offline profile is an implemented service or a proven business case.
+
+For deferred jobs, compare the full delivery latency and cost of satellite/hybrid, physical media and fibre. No satellite service or schedule is assumed.

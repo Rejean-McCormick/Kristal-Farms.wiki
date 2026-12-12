@@ -11,7 +11,7 @@ Cold climate is a meaningful design advantage, but the project does not claim a 
 
 ## Discipline
 
-Public efficiency benchmarks are kept as **context only**. It did not set a default Kristal Farms PUE of 1.10–1.20.
+Public efficiency benchmarks are **context only**. They do not set a default Kristal Farms PUE of 1.10–1.20.
 
 A real node must measure:
 
