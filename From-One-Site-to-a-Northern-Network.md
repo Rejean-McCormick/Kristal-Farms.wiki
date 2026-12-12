@@ -1,13 +1,13 @@
 # From One Site to a Northern Network
 
-The long-term concept is a **chain of hydro/compute/fibre/port nodes** across northern Québec and Labrador.
+**New basic unit (2026-10-12):** a [[Kristal Wink]] can begin with one wind turbine, intermittent local AI, a durable Kristal store and a minimal safety/continuity reserve. Independent production under suitable conditions does not require a prebuilt fibre backbone or a line connecting every unit.
 
-Primary corridors:
+A growing network could contain standalone Winks, connected Winks and larger hydro/renewable serviced-compute locations. Nodes can exchange Kristals by digital transfer or encrypted physical media; they may also share fibre, local electrical interties, logistics and repair services where these add value.
 
-- **fibre** — digital value;
-- **marine transport** — workers, equipment, freight and supplies;
-- **shorter local/regional electrical links** — where useful for backup, balancing or resilience.
+Possible corridors:
 
-The concept is not one giant southbound HV export corridor and not one mega-dam program. It is a portfolio of nodes that can scale independently and learn from each other.
+- **digital** — opportunistic links and high-capacity fibre where service profiles need them;
+- **physical** — marine/air transport for staff, equipment and secure Kristal media;
+- **local energy** — short electrical distribution or backup ties where legally and technically approved.
 
-A conceptual chain shown on a poster or Showcase is a **network vision**, not a surveyed fibre route, road, transmission line or selected sequence of projects.
+The goal is distributed resilience in energy and knowledge, not a promise that a wind-only turbine provides firm village power during calm weather. Any drawn chain is a network vision, **not** a surveyed corridor, approved site sequence or commitment of local consent. See [[Kristals Operatoires et Export Hors Ligne]] and [[Gouvernance Collective et Assemblee des Fondateurs]].

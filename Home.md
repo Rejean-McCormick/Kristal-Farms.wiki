@@ -4,11 +4,11 @@
 
 Kristal Farms is a northern hydro/renewable resource-access architecture built around one central inversion:
 
-> **Bring flexible compute to remote energy, consume the electricity locally, and export digital value by fibre rather than defaulting to long roads and long high-voltage export corridors.**
+> **Bring flexible compute to remote renewable energy, protect community needs, and export the value either as portable Kristals or through connected compute services where fibre is justified.**
 
 The reference architecture is:
 
-> **new generation → protected community interface → flexible compute → fibre export**
+> **local renewable generation → protected community priority → interruptible compute → portable Kristals (offline possible) / connected services (fibre as needed)**
 
 Community and critical loads have priority over interruptible compute. Compute can be placed near generating works, near a community/port, or split between both according to electrical distance, fibre, logistics, operations, environment, security, useful heat and host-community preference.
 
@@ -18,6 +18,9 @@ Community and critical loads have priority over interruptible compute. Compute c
 
 ## Start here
 
+- [[Kristal Wink]]
+- [[Kristals Operatoires et Export Hors Ligne]]
+- [[Gouvernance Collective et Assemblee des Fondateurs]]
 - [[Project State]]
 - [[Project Direction]]
 - [[The Core Idea]]
@@ -38,3 +41,7 @@ No active site is selected. Site-specific engineering head, design flow, buildab
 ## Interpretation rule
 
 A point is not a dam site. A community centroid is not a port coordinate. A managed marine facility is not heavy-lift certification. Terrain drop is not project head. Planning margin is not compute capacity. A benchmark is not a site cost. Evidence coverage is not site quality.
+
+## New direction — 12 October 2026
+
+**Kristal Wink** is the proposed one-turbine, offline-capable cell: AI processing can slow or hibernate with wind and community demand; Kristals can be delivered later over a network or on encrypted physical media. High-capacity fibre remains necessary for some workloads, but is no longer assumed to be a universal prerequisite for useful output or a first small cell. Economics, performance, energy protection and community arrangements remain unvalidated.

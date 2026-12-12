@@ -2,21 +2,26 @@
 
 ## Primary rule
 
-Kristal Farms should not begin by asking “how many spare MW does the village have?” It begins by asking whether **new remote generation** can support both protected community value and a flexible digital load.
+Kristal Farms must not start by assuming villages have spare megawatts. New renewable generation must be assessed on its own terms, with **essential community needs before flexible compute** and no fictitious hosting capacity.
 
-## Architecture
+## Two operating scales
 
-> **new generation → protected community interface → flexible compute → fibre export**
+- **Kristal Wink (new direction, 2026-10-12):** potentially one wind turbine, local intermittent AI compute, durable Kristal storage and a small reserve for safe operation/shutdown. The workload slows as wind falls, checkpoints and hibernates when needed. A single cell can work offline, without depending on large batteries or high-capacity fibre for deferred crystallization workloads.
+- **Larger renewable/serviced-compute node:** new hydro/renewable generation, protected community interface, scalable compute pads and fibre handoff for workloads whose service profiles require a permanent connection.
+
+Both are **design concepts** requiring engineering and commercial validation. Winks may be linked by optional electrical/network connections. Wind-only autonomy of compute does not imply a firm power supply to the village during prolonged calm conditions.
 
 ## Mandatory design rules
 
-1. Community and critical loads are priority loads.
-2. Compute is flexible/curtailable before essential community service.
-3. New generation and compute scale together.
-4. Generation-side, village/port-side and hybrid compute layouts are all valid.
-5. Heat reuse is justified by useful sinks and economics, the universal mandatory heat-recovery rule is superseded; heat reuse is justified by useful sinks and economics.
-6. Short local/MV electrical links are acceptable and often necessary; the target is avoided/reduced long HV export burden.
-7. Fibre route/capacity/redundancy must be evidenced before a site claim.
-8. External renewable projects are references, not Kristal Farms candidates.
-9. No site ranking is active.
-10. Regulatory applicability must be determined for each ownership/interconnection architecture.
+1. Community and critical loads take priority; computational processing is the curtailable load.
+2. Power-system safety, essential loads and emergency shedding must be enforced independently of generative AI; authorization and local rights matter.
+3. Compute dispatch is limited by measured safely available power (not turbine nameplate), with reserve and ramp constraints; checkpoints enable interruption and recovery.
+4. A limited battery may support control, storage integrity and safe shutdown; battery size is an engineering decision, never presumed sufficient for continuous compute or village life-safety loads.
+5. Turbine-tower placement of batteries/computers is optional and requires manufacturer/code/fire/thermal/vibration/maintenance review; a separate base cabinet is also possible.
+6. Generation-side, village/port-side and hybrid layouts remain valid for larger nodes.
+7. Heat reuse is optional when practical sinks and lifecycle economics justify it.
+8. Local MV connections may be needed; neither planning margin nor existing grid proximity is compute-hosting proof.
+9. High-capacity fibre route/capacity/redundancy must be evidenced **when a workload requires it**; transportable Kristals need a different, verified delivery/security profile.
+10. No site ranking is active. Regulatory, environmental, Indigenous/community and land/energy governance must be validated for each concept.
+
+See [[Kristal Wink]], [[Fibre as the Export Corridor]] and [[Governance FPIC and Community Benefits]].

@@ -1,17 +1,14 @@
 # The Core Idea
 
-Remote renewable development normally asks:
+A remote renewable resource normally invites the question: *How do we deliver its electricity to an existing distant load?* Kristal Farms asks whether the flexible digital load can instead operate near the energy, while preserving priority community service.
 
-> How do we move electricity from the remote resource to an existing load centre?
+**2026-10-12 direction:** export need not always be a live high-capacity fibre stream. There are now **two complementary value-delivery profiles**:
 
-Kristal Farms asks a different question:
+1. **Offline-first Kristal production:** compute and crystallize knowledge locally, checkpoint when energy is scarce, then ship Kristals or verified parts over opportunistic connectivity or encrypted physical media (air/sea).
+2. **Connected compute tenancy:** export digital processing/data continuously over fibre when actual clients need high capacity, latency, redundancy or interactive operation.
 
-> Can a transportable digital load be brought to the renewable resource, use the electricity locally, and export the resulting value over fibre?
+One proposed elementary node is the **[[Kristal Wink]]** — a single wind turbine with interruptible AI compute, durable storage, a small safety/continuity energy reserve and local access. Multiple Winks may interconnect, but an isolated Wink can still do useful *intermittent* work when resourced. That does not mean it guarantees village electricity or earns money without confirmed customers.
 
-This is not simply a cold-climate data-centre concept. It is a **resource-access architecture** intended for places where long new roads, high-voltage lines, substations and export infrastructure can dominate the burden of developing remote energy.
+The design is a **resource-access and community-resilience hypothesis**, not merely a cold-climate data-centre proposal. Roads, towers, cables, logistics, energy electronics, safety, cooling, rights and costs still matter. Comparison with traditional electrical export must use equivalent scope and evidence; earlier fibre-dependent economic scenarios remain historical scenario results and cannot be transferred unmodified to a Wink.
 
-The model only makes sense when the full alternative is compared. Local compute still requires real infrastructure: generation, local electrical works, pads, fibre, logistics, cooling, security, operations and possibly port/local-road upgrades.
-
-The thesis is therefore conditional but strong:
-
-> **Kristal Farms should advance only where the local-compute/digital-export architecture has a demonstrable structural advantage over the realistic electrical-export alternative.**
+See [[Energy Hosting Architecture]], [[Kristals Operatoires et Export Hors Ligne]], [[Gouvernance Collective et Assemblee des Fondateurs]] and [[Economic Architecture Frontier]].

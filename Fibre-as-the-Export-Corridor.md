@@ -1,22 +1,26 @@
-# Fibre as the Export Corridor
+# Fibre as the Export Corridor — workload-dependent
 
-Fibre is not a secondary utility in Kristal Farms. It is the infrastructure that exports **digital value** after electricity is consumed locally.
+**Updated 2026-10-12.** Fibre remains a major export corridor for **connected compute tenancy**, but it is **no longer a universal dependency** for *offline-first Kristal production*. The earlier fibre-first economic studies still describe a valid **connected-service scenario**; they do not prove that every Wink needs high-capacity fibre.
 
-## What must be evidenced
+## Two profiles
 
-- actual carrier/backbone;
-- route and landing geometry;
-- capacity and upgrade path;
-- redundancy/diverse routing;
-- dark/wholesale availability;
-- commercial terms;
-- latency and reliability requirements;
-- permits, shore-end works and marine constraints where applicable.
+- **Connected/fibre-intensive:** interactive workloads, tenant infrastructure, frequent large transfers and latency/SLA-sensitive services require a specified provider, route, capacity and reliability.
+- **Deferred crystallization:** an authorized local AI can create and store Kristals offline, then send them over opportunistic links or ship cryptographically protected, integrity-checked media via air/sea. During a fibre outage, this work may continue subject to energy, input data, authorizations and local models; delivery and updates can be delayed.
 
-## Current evidence discipline
+Offline-first **does not mean zero communications**: maintenance, security response, key rotation, contractual exchange, software updates and telemetry may still need some connectivity, and every profile must document those needs. Transport media, chain of custody, encryption, authentication, versioning and loss/recovery procedures are required for secure shipment.
 
-The integrated atlas can represent a community's telecom context without drawing an invented cable. Operating, planned, interim and unresolved states remain separate.
+## Evidence needed when fibre is required
 
-Nunavik EAUFON context is useful as a real northern fibre reference. North Labrador remains a different case: older Bell-backed plans cannot be treated as a completed backbone after provider withdrawal; replacement architecture requires current verification.
+- actual carrier/backbone, route and landing geometry;
+- capacity, upgrade path, diversity, repair, commercial terms and SLA;
+- latency/reliability and operational continuity requirements;
+- shore-end constraints, permissions and marine works if applicable.
 
-A fibre marker is not evidence that a multi-MW compute tenant can obtain the required service at a proposed site.
+## Evidence needed for offline delivery
+
+- expected Kristal output volume and transfer/storage cost;
+- end-to-end authenticity, confidentiality, fragment completeness and recovery;
+- buyer requirements for freshness, latency, lawful export, data governance and delivery;
+- total economics including logistics and offline maintenance.
+
+The integrated atlas must not invent telecom geometry. Existing northern telecom references remain contextual evidence, not assured hosting capacity. See [[Kristals Operatoires et Export Hors Ligne]] and [[Economic Architecture Frontier]].

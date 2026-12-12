@@ -20,3 +20,7 @@ The current 64-case distance grid demonstrates that the method can produce both 
 A positive difference is called **remaining unpriced Kristal Farms budget**, not savings.
 
 Project economics require real distances, engineering, quotations, commercial terms and regulatory analysis within a corridor/site dossier.
+
+## Scope of existing results after 2026-10-12
+
+These calculations concern the **fibre-export scenario** defined when the test was built. They do not include the proposed single-turbine [[Kristal Wink]], offline Kristal delivery, checkpoint efficiency, demand for Kristals or collective revenue allocation. A separate cost/revenue model is required before claiming profitability without high-capacity fibre.

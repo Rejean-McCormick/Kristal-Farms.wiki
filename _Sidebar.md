@@ -6,6 +6,11 @@
 - [[Project Direction]]
 - [[Corridor Dossier Strategy]]
 
+### New direction (2026-10-12)
+- [[Kristal Wink]]
+- [[Kristals Operatoires et Export Hors Ligne]]
+- [[Gouvernance Collective et Assemblee des Fondateurs]]
+
 ### Core architecture
 - [[The Core Idea]]
 - [[Why the North]]

@@ -20,3 +20,7 @@ These are design directions, not predetermined legal answers:
 - transparent metrics and independent remedy.
 
 The atlas does not infer consent or support from geographic proximity.
+
+## Proposed Wink governance model
+
+A common founders' charter and **collective local governance** are directions to be developed, not already adopted institutions. Site consent, rights-holder authority and community priorities govern the actual energy interface. Surplus-powered compute may pause during severe cold or other local demand peaks. Transparent revenue-sharing, investment in community energy/connectivity, portability of Kristals and independent audit are possible negotiated benefits, not guaranteed outcomes. See [[Gouvernance Collective et Assemblee des Fondateurs]] and [[Kristal Wink]].

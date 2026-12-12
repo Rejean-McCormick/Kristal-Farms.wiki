@@ -1,6 +1,6 @@
 # Project State
 
-**Current baseline:** 2026-08-30
+**Original evidence baseline:** 2026-08-30; **direction update:** 2026-10-12
 **Screening:** unranked
 
 Kristal Farms has a controlled project architecture, evidence model, hydrology/geometry pipelines, integrated geospatial atlas, public layer catalog and structural economic-comparison method.
@@ -10,7 +10,7 @@ Kristal Farms has a controlled project architecture, evidence model, hydrology/g
 - remote new hydro/renewable generation is the primary resource-access thesis;
 - community and critical electrical loads are protected ahead of interruptible compute;
 - compute placement may be generation-side, community/port-side or hybrid;
-- fibre is the primary export corridor for digital value;
+- fibre is the export corridor for the original connected-compute model; offline-first transport of Kristals is now an additional proposed profile;
 - serviced compute pads can provide power, cooling, fibre, security, metering and logistics interfaces while tenants retain control of their hardware, software, models, data and keys;
 - heat is a co-product recovered where useful sinks justify the infrastructure;
 - marine logistics can reduce the need for long road access;
@@ -42,3 +42,7 @@ The current method compares long electrical/road export infrastructure with loca
 - full CAPEX/OPEX and bankable economics.
 
 Appearance in the atlas does not make a river or community a Kristal Farms project.
+
+## Direction overlay (12 October 2026; not a validated site claim)
+
+The owner has added [[Kristal Wink]] (a proposed single-turbine, wind-following local AI cell), [[Kristals Operatoires et Export Hors Ligne]] (knowledge objects delivered without a permanent high-capacity connection) and [[Gouvernance Collective et Assemblee des Fondateurs]] (collective anti-capture governance). The historical hydro/fibre economic frontier remains valid only for the scenarios it tested; no profitability, full autonomous village supply or operational Kristal protocol has been established.

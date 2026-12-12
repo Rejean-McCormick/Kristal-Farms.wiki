@@ -1,6 +1,6 @@
 # Glossary
 
-**Kristal Farms** — northern energy/compute/fibre/logistics architecture documented in this wiki.
+**Kristal Farms** — northern renewable-energy, interruptible-compute and knowledge-crystallization architecture; supports portable Kristal and connected/fibre service profiles.
 
 **Serviced compute pad** — site/pad providing physical interfaces such as power, cooling, fibre, security and logistics while tenant systems remain tenant-controlled.
 
@@ -27,3 +27,15 @@
 **UNPRICED** — explicit state for a cost not yet known; never silently treated as zero.
 
 **Corridor** — research grouping unless real infrastructure geometry is separately evidenced; not automatically a route.
+
+**Kristal Wink** — proposed elementary cell (possibly one wind turbine) with energy-responsive offline-capable AI compute, durable Kristal storage, and a small operational/safety energy reserve.
+
+**Kristal** — structured, versioned knowledge/intellectual-work unit with explicit contexts and orientations; the portable/offline product direction is proposed and subject to protocol definition.
+
+**Kristal opératoire** — candidate future validated process compiled/crystallized for repeatable local execution, with declared domain, authority and fallbacks; not a blanket correctness claim.
+
+**Hibernation** — safe suspension of nonessential compute and checkpoint of work when energy or community needs require it.
+
+**Assemblée des fondateurs** — proposed body to set/change common governance parameters under a charter yet to be agreed; not a substitute for rights-holder/community authority.
+
+**Offline-first export** — Kristals delivered asynchronously (network opportunity or protected physical media); not a promise of zero connectivity or zero latency.

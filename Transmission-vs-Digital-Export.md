@@ -8,7 +8,7 @@ Remote generation → access roads → substations/switching → long electrical
 
 ## Kristal Farms architecture
 
-Remote generation → short/local electrical works → flexible compute → fibre export of digital value.
+Remote generation → short/local electrical works → flexible compute → **portable Kristals for deferred work**, or **fibre-connected service** for bandwidth-sensitive workloads.
 
 This does not mean “no roads” or “no electrical lines.” Both architectures require enabling infrastructure. The question is whether the Kristal Farms configuration can avoid or materially reduce the **long** corridors that dominate a conventional remote-export case.
 
@@ -25,3 +25,7 @@ This does not mean “no roads” or “no electrical lines.” Both architectur
 - financing, contingency, O&M and schedule.
 
 The current method establishes only a structural frontier using external benchmarks. Project economics require site-specific quotations and engineering.
+
+## Revised comparison boundary (2026-10-12)
+
+The original fibre export model remains a connected-compute scenario. A stand-alone [[Kristal Wink]] adds a distinct alternative with wind variability, checkpointing, local data storage, secure physical delivery, optional telecom, turbine/converter costs and explicit sales of Kristals. Existing break-even numbers must **not** be reused as a Wink business case. A site-by-site equal-scope economic model is needed.
